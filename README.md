@@ -1,7 +1,8 @@
 ## Fork 同步记录 · 2026-12-22
 
 - 同步前的 Fork 提交为 [`4b0d5e58d0bc07977b078241e122afaa3310d1f2`](https://github.com/openai/whisper/commit/4b0d5e58d0bc07977b078241e122afaa3310d1f2)。
-- 当前基于正式发布版 v20250625，对应提交为 [`31243bad24cc746f07d4c8bfdd2d974872cb1803`](https://github.com/openai/whisper/commit/31243bad24cc746f07d4c8bfdd2d974872cb1803)。
+- 回溯版本采用正式发布版 v20250625，对应提交为 [`31243bad24cc746f07d4c8bfdd2d974872cb1803`](https://github.com/openai/whisper/commit/31243bad24cc746f07d4c8bfdd2d974872cb1803)。
+- 当前代码已同步至 openai/whisper 的 main 分支提交 [`86098128c0b4f24f0e2aa2994de830614b474227`](https://github.com/openai/whisper/commit/86098128c0b4f24f0e2aa2994de830614b474227)。除本段记录外，文件内容与该提交一致。
 
 ----
 
